@@ -184,7 +184,7 @@ export class OutboundCallController {
       }
 
       const scheduledCall = await ScheduledCall.findOne({
-        _id: callId,
+        vapiCallId: callId,
         userId,
       });
 

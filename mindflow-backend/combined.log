@@ -602,3 +602,12 @@
 {"level":"info","message":"Session updated successfully:","sessionId":"0aca0be0-5c66-4766-8e06-bc13a42247b3","timestamp":"2026-04-14T05:47:58.024Z"}
 {"level":"info","message":"Fetching all chat sessions for user: 69dd3782c1227db6f8424764","timestamp":"2026-04-14T05:47:58.128Z"}
 {"level":"info","message":"Found 1 sessions for user 69dd3782c1227db6f8424764","timestamp":"2026-04-14T05:47:58.206Z"}
+{"level":"info","message":"Connected to MongoDB Atlas","timestamp":"2026-04-15T18:31:58.624Z"}
+{"level":"info","message":"Server is running on port 3001","timestamp":"2026-04-15T18:31:58.642Z"}
+{"level":"info","message":"Inngest endpoint available at http://localhost:3001/api/inngest","timestamp":"2026-04-15T18:31:58.643Z"}
+{"level":"info","message":"Fetching all chat sessions for user: 69dd3782c1227db6f8424764","timestamp":"2026-04-15T18:32:53.965Z"}
+{"level":"info","message":"Found 1 sessions for user 69dd3782c1227db6f8424764","timestamp":"2026-04-15T18:32:54.084Z"}
+{"level":"info","message":"Fetched 0 activities for user 69dd3782c1227db6f8424764","timestamp":"2026-04-15T18:32:54.617Z"}
+{"level":"info","message":"Connected to MongoDB Atlas","timestamp":"2026-04-15T19:42:12.749Z"}
+{"level":"info","message":"Server is running on port 3001","timestamp":"2026-04-15T19:42:12.763Z"}
+{"level":"info","message":"Inngest endpoint available at http://localhost:3001/api/inngest","timestamp":"2026-04-15T19:42:12.763Z"}
